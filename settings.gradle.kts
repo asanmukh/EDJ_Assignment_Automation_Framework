@@ -1,0 +1,1 @@
+rootProject.name = "EDJ_Assignment_Automation_Framework"
